@@ -6,7 +6,7 @@ description: Small-scale wheeled robot capable of continuous jumping
 section: graduate-research
 ---
 
-(This work has been accepted to the Journal of Field Robotics. Some materials are not disclosed yet. Please email me for more information!)
+(This work is published in the [Journal of Field Robotics](https://doi.org/10.1002/rob.70382). Please email me for more information!)
 ###### ㅤ
 ## Quasi-Direct-Drive Jumping Robot
 ###### ㅤ

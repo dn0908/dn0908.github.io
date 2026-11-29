@@ -6,13 +6,15 @@ weight: 4  # Adjust to control navbar order
 ---
 ### ㅤ
 ## Under Review / In Preparation
+- **[P.3]** Ghadi Nehme, **<u>Dahyun Nam</u>**, Akshay Govind Srinivasan, Faez Ahmed. [**_RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop._**](https://arxiv.org/abs/2611.23855) (Under Review) [[Project Page](https://ghadinehme.com/robobuilder.github.io/)]
+
 - **[P.2]** **<u>Dahyun Nam</u>**, Wonseok Choi, et al. **_Gram-Suit: A Sub-1 kg Soft Hip Exosuit with Extension-Dominant Bidirectional Assistance via a Single-Motor Differential Mechanism._** Science Robotics (Under Review)
 
 - **[P.1]** Jin-Hee Lee, **<u>Dahyun Nam</u>**, Robin Inho Kee, YoungKey Kim, Seok-Jun Buu. [**_Vision-Ultrasound Robotic System based on Deep Learning for Gas and Arc Hazard Detection in Manufacturing._**](https://arxiv.org/abs/2502.05500) Engineering Applications of Artificial Intelligence (Under Review) Equal Contribution (1st Author)
 
 ### ㅤ
 ## Journal Articles
-- **[J.3]** Seung-Hyun An, Sang-Min Baek, **<u>Dahyun Nam</u>**, et al. (2026). **_Thermally Limited Motor Overdrive for Continuous Quasi-Direct-Drive Jumping in a Small-Scale Wheeled Robot._** Journal of Field Robotics
+- **[J.3]** Seung-Hyun An, Sang-Min Baek, **<u>Dahyun Nam</u>**, Pilwoo Lee, Soo-Hwan Chae, Dong-Jun Lee, Gwang-Pil Jung, Kyu-Jin Cho (2026). [**_Motor Overdrive for Repeated Quasi-Direct-Drive Jumping in a Small-Scale Wheeled Robot With Thermal Operating Constraints._**](https://doi.org/10.1002/rob.70382) Journal of Field Robotics
 
 - **[J.2]** **<u>Dahyun Nam</u>**, Seoyeon Choi, Joonho Ko, Seungjin Kim, Youngeon Ko, Hyeongwoo Nam, Jin Lee, Dae-Eun Kim (2024). [**_Design and Development of an Unmanned Water Rescue Platform with Emergency Detection and Self-inflating Life Jacket Launching Mechanism._**](https://doi.org/10.3795/KSME-C.2024.12.2.057) Trans. Korean Soc. Mech. Eng. C
 
